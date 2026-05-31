@@ -1,0 +1,19 @@
+{
+  "plugins": {
+    "enabled": true,
+    "autoLoad": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python install_dependencies.py"
+          }
+        ]
+      }
+    ]
+  }
+}

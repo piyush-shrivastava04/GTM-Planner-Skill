@@ -1,0 +1,21 @@
+{
+  "name": "gtm-planner",
+  "description": "Comprehensive 90-day go-to-market strategy builder with customer acquisition channels, budget allocation, growth targets, and tactical execution roadmaps. Produces detailed launch plans with weekly milestones, success metrics, and channel optimization frameworks. Use when planning product launches, market expansion, customer acquisition strategies, or creating GTM roadmaps with channel mix and resource allocation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Piyush Shrivastava",
+    "email": "piyush2.shrivastava2017@gmail.com"
+  },
+  "keywords": [
+    "go-to-market",
+    "gtm-strategy",
+    "product-launch",
+    "customer-acquisition",
+    "channel-strategy",
+    "growth-planning",
+    "market-expansion",
+    "launch-roadmap",
+    "budget-allocation",
+    "marketing-strategy"
+  ]
+}
